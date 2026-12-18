@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720">
+  <rect width="1200" height="720" fill="#151821" />
+  <pattern id="p2" width="48" height="48" patternUnits="userSpaceOnUse">
+    <circle cx="24" cy="24" r="1.2" fill="#ffffff" fill-opacity="0.08" />
+  </pattern>
+  <rect width="1200" height="720" fill="url(#p2)" />
+  <rect x="60" y="60" width="1080" height="600" rx="24" fill="none" stroke="#ffffff" stroke-opacity="0.1" stroke-dasharray="8 8" />
+  <polygon points="600,195 730,360 600,455 470,360" fill="#1e2431" stroke="#ffffff" stroke-opacity="0.14" stroke-width="2" />
+  <text x="600" y="530" text-anchor="middle" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="18" letter-spacing="3">
+    PROJECT 02 COVER PLACEHOLDER
+  </text>
+</svg>

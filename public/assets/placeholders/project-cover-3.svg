@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720">
+  <rect width="1200" height="720" fill="#14181f" />
+  <rect x="60" y="60" width="1080" height="600" rx="24" fill="none" stroke="#ffffff" stroke-opacity="0.1" stroke-dasharray="8 8" />
+  <rect x="420" y="210" width="160" height="160" rx="20" fill="#1d2330" stroke="#ffffff" stroke-opacity="0.14" />
+  <rect x="620" y="260" width="160" height="160" rx="20" fill="#232a39" stroke="#ffffff" stroke-opacity="0.14" />
+  <text x="600" y="530" text-anchor="middle" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="18" letter-spacing="3">
+    PROJECT 03 COVER PLACEHOLDER
+  </text>
+</svg>

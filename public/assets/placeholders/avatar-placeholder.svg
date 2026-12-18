@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 480">
+  <rect width="400" height="480" fill="#181b22" />
+  <rect x="16" y="16" width="368" height="448" rx="18" fill="none" stroke="#ffffff" stroke-opacity="0.1" stroke-dasharray="6 6" />
+  <circle cx="200" cy="175" r="56" fill="#262b36" stroke="#ffffff" stroke-opacity="0.14" stroke-width="2" />
+  <path d="M104 360 C104 290, 296 290, 296 360" fill="#262b36" stroke="#ffffff" stroke-opacity="0.14" stroke-width="2" />
+  <text x="200" y="425" text-anchor="middle" fill="#9ca3af" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="13" letter-spacing="1.5">
+    PORTRAIT PLACEHOLDER
+  </text>
+</svg>

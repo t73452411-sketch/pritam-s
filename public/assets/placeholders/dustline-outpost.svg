@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#c76f3d"/>
+      <stop offset=".48" stop-color="#5f3529"/>
+      <stop offset="1" stop-color="#17151b"/>
+    </linearGradient>
+    <linearGradient id="ground" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#4b352c"/>
+      <stop offset="1" stop-color="#16151b"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#sky)"/>
+  <circle cx="935" cy="150" r="80" fill="#ffd09a" opacity=".28"/>
+  <path d="M0 390 170 250 310 355 438 235 590 390 760 220 900 355 1060 190 1200 330V675H0Z" fill="#272128"/>
+  <path d="M0 480 220 390 410 475 610 365 790 460 1010 360 1200 430V675H0Z" fill="url(#ground)"/>
+  <path d="M0 505 290 450 475 500 690 425 915 495 1200 430V675H0Z" fill="#241c1c" opacity=".8"/>
+  <path d="M440 365h285v128H440z" fill="#24272b" stroke="#c7aa86" stroke-opacity=".35" stroke-width="4"/>
+  <path d="M490 300h170v65H490z" fill="#30353a" stroke="#c7aa86" stroke-opacity=".28" stroke-width="4"/>
+  <path d="M520 250h110v50H520z" fill="#41484c"/>
+  <path d="M492 430h170v16H492z" fill="#a66f3f" opacity=".7"/>
+  <path d="M420 492h335" stroke="#d3a16c" stroke-opacity=".35" stroke-width="8"/>
+  <path d="M0 625 420 500 720 500 1200 625" fill="none" stroke="#bc865c" stroke-opacity=".28" stroke-width="22"/>
+  <text x="600" y="610" text-anchor="middle" fill="#f5dcc7" fill-opacity=".7" font-family="sans-serif" font-size="20" letter-spacing="5">DUSTLINE OUTPOST — COVER PLACEHOLDER</text>
+</svg>

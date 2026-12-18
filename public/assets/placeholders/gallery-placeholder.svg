@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 625">
+  <rect width="1000" height="625" fill="#171b24" />
+  <rect x="36" y="36" width="928" height="553" rx="18" fill="none" stroke="#ffffff" stroke-opacity="0.1" stroke-dasharray="6 6" />
+  <rect x="110" y="130" width="780" height="320" rx="12" fill="#1f2532" stroke="#ffffff" stroke-opacity="0.08" />
+  <text x="500" y="515" text-anchor="middle" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="15" letter-spacing="2.5">
+    SCREENSHOT / GALLERY IMAGE PLACEHOLDER
+  </text>
+</svg>

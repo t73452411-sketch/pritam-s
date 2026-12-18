@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675">
+  <defs>
+    <linearGradient id="mist" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#9fbcae"/>
+      <stop offset=".45" stop-color="#426c61"/>
+      <stop offset="1" stop-color="#10231f"/>
+    </linearGradient>
+    <linearGradient id="stone" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#7d887a"/>
+      <stop offset="1" stop-color="#2b3934"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#mist)"/>
+  <circle cx="600" cy="225" r="130" fill="#d5f1c4" opacity=".24"/>
+  <path d="M0 0h250l90 675H0zm1200 0H950l-90 675h340Z" fill="#10241f"/>
+  <path d="M245 0h710l-90 675H335Z" fill="#29483f" opacity=".42"/>
+  <path d="M360 260h480v330H360z" fill="url(#stone)" stroke="#9ab09f" stroke-opacity=".3" stroke-width="5"/>
+  <path d="M410 340h380v250H410z" fill="#1c312c"/>
+  <path d="M460 390h280v200H460z" fill="#88a08e" opacity=".25"/>
+  <path d="M390 280h420l-45-70H435Z" fill="#59665d"/>
+  <path d="M430 170h340v60H430z" fill="#414d47"/>
+  <path d="M470 155c80-115 120-75 182-135 52 56 42 115 95 150Z" fill="#142e27"/>
+  <path d="M0 540 390 455h420l390 85v135H0Z" fill="#10241f"/>
+  <path d="M520 590c36-132 34-216 117-305 50 92 67 194 96 305Z" fill="#1d4a38" opacity=".72"/>
+  <text x="600" y="625" text-anchor="middle" fill="#daf0dd" fill-opacity=".72" font-family="sans-serif" font-size="20" letter-spacing="5">SANCTUM OF ROOTS — COVER PLACEHOLDER</text>
+</svg>
